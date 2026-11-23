@@ -11,6 +11,7 @@
 ## 👨‍💻 About Me
 
 - 🪼 **Engineer at [AirJelly / Low Entropy AI](https://www.airjelly.ai/)** in Beijing, working on how desktop agents see, remember, and share context.
+- 🏢 **Former engineering intern at ByteDance** across Data-AML, ByteDance Cloud, and Meego AI.
 - 🎓 **Software Engineering student** at [Tongji University](https://cs.tongji.edu.cn/) in Shanghai.
 - 🌱 **Open-source contributor** to [Robyn](https://github.com/sansyrox/robyn), an async Python web framework powered by a Rust runtime.
 - 🏓 **Table tennis player since age six.** At Tongji, that interest turned into [TJTT](https://github.com/Charlie-BU/TJTT-Studio), a campus rating website and mini program that sparked an interest in full-stack development.
@@ -26,6 +27,16 @@
 - **Daily reports.** Added incremental refresh as new activity arrives. Preserved earlier cited events across refreshes so a changing report can still point back to its evidence.
 - **Team sync.** Built a live update path alongside historical backfill, with batched privacy review before sharing. Refined change detection to track individual rows so live sync can pick up targeted updates and recover missed changes.
 - **Website agent.** Helped bring the website agent from its initial framework and knowledge base to a live MVP, then connected product analytics and agent tracing.
+
+## 🏢 Previously at ByteDance
+
+**Engineering internship · August 2025–August 2026**
+
+- **Data-AML.** Worked on frontend implementation and contributed to the team’s FORCE conference preparation.
+- **ByteDance Cloud.** Built an automated anomaly inspection tool for AI components from scratch, covering technical design, implementation, and QA iterations.
+- **Meego AI.** Worked on an agent product built with Go and Eino. Resolved 40+ interaction, UI, and usability bugs during a month of beta testing.
+
+[Read the internship retrospective on Douyin (Chinese) ↗](https://www.douyin.com/article/7671023135059201290)
 
 ## 🔓 Open-source work
 
