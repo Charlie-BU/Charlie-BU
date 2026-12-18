@@ -2,7 +2,7 @@
 
 # 🤵 Hi, I’m Charlie
 
-**Full-stack engineer at [AirJelly](https://www.airjelly.ai/) · Software Engineering at [Tongji University](https://cs.tongji.edu.cn/)**
+**AI engineer at [AirJelly](https://www.airjelly.ai/) · Software Engineering at [Tongji University](https://cs.tongji.edu.cn/)**
 
 [Website](https://charliebu.cn) · [GitHub](https://github.com/Charlie-BU) · [Email](mailto:15947513567charlie@gmail.com) · [CV ↗](https://charlie-assets.oss-rg-china-mainland.aliyuncs.com/CV-2026.05.pdf)
 
